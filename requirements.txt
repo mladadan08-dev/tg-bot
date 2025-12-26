@@ -1,0 +1,6 @@
+pyTelegramBotAPI==4.14.0
+selenium==4.16.0
+requests
+python-dotenv
+psycopg2-binary
+SQLAlchemy
